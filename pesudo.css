@@ -1,0 +1,71 @@
+html,body
+{
+    margin:0px;
+    padding:0px;
+}
+nav
+{
+    background-color:rgb(127, 255, 0);
+    padding-top:5px;
+    padding-bottom:6px;
+   width:100%;
+   top:5px;
+   position:fixed;
+
+}
+
+nav a
+{
+    color:white;
+    margin-left:50px;
+    text-decoration:none;
+}
+
+
+button
+{
+    background-color:red;
+    border:1px solid  yellow;
+    margin:20px;
+    outline:none;
+    left:300px;
+    box-shadow: 2px 2px 2px orange;
+    border-radius: 40px;
+    bottom:40px;
+
+}
+
+
+
+a:link
+{
+text-decoration:none;
+
+}
+
+a:hover
+{
+    text-decoration:underline;
+}
+
+a:visited
+{
+    color:hotpink;
+}
+
+a:active 
+{
+    color:cornflowerblue;
+    font-size:50px;
+}
+
+button:hover
+{
+    background-color:rgb(165, 42, 42);
+    box-shadow: 2px 2px 2px red;
+    transform:scale(1.5);
+}
+button:active
+{
+    background-color:rgb(255, 0, 0);
+}

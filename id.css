@@ -1,0 +1,37 @@
+html,body
+{
+    margin:0px;
+    padding:0px;
+}
+nav
+{
+    background-color:rgb(0, 0, 255);
+    padding-top:30px;
+    padding-bottom:30px;
+    position:fixed;
+    top:05;
+    width:100%;
+}
+
+a
+{
+    color:white;
+    text-decoration: none;
+    margin-left:65px;
+}
+
+button 
+{
+    margin:20px;
+    background-color:rgb(0, 128, 0);
+    border:1px solid green;
+    outline:none;
+    color:white;
+    padding:5px;
+    border-radius:10px;
+    box-shadow:2px 2px 2px red;
+    position:relative;
+    left:300px;
+}
+
+
